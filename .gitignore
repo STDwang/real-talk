@@ -1,0 +1,17 @@
+# Local private profile & scan caches (never commit personal data)
+config/profile.local.md
+*.local.md
+*.local.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
